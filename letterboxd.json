@@ -1,7 +1,15 @@
 {
   "user": "kyyllannn",
-  "fetched": "2026-11-28T21:00:52.919Z",
+  "fetched": "2026-12-10T04:16:47.442Z",
   "entries": [
+    {
+      "title": "The Bourne Identity",
+      "year": "2002",
+      "rating": "★★★½",
+      "watched": "2026-12-09",
+      "rewatch": false,
+      "url": "https://letterboxd.com/kyyllannn/film/the-bourne-identity-2002/"
+    },
     {
       "title": "Mission: Impossible III",
       "year": "2006",
@@ -57,14 +65,6 @@
       "watched": "2026-11-11",
       "rewatch": false,
       "url": "https://letterboxd.com/kyyllannn/film/a-view-to-a-kill/"
-    },
-    {
-      "title": "Octopussy",
-      "year": "1983",
-      "rating": "★★★★",
-      "watched": "2026-11-10",
-      "rewatch": false,
-      "url": "https://letterboxd.com/kyyllannn/film/octopussy/"
     }
   ]
 }
