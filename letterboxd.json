@@ -1,7 +1,15 @@
 {
   "user": "kyyllannn",
-  "fetched": "2026-12-10T04:16:47.442Z",
+  "fetched": "2026-12-13T05:15:55.621Z",
   "entries": [
+    {
+      "title": "The Bourne Supremacy",
+      "year": "2004",
+      "rating": "★★★★½",
+      "watched": "2026-12-12",
+      "rewatch": false,
+      "url": "https://letterboxd.com/kyyllannn/film/the-bourne-supremacy/"
+    },
     {
       "title": "The Bourne Identity",
       "year": "2002",
@@ -57,14 +65,6 @@
       "watched": "2026-11-13",
       "rewatch": false,
       "url": "https://letterboxd.com/kyyllannn/film/the-living-daylights/"
-    },
-    {
-      "title": "A View to a Kill",
-      "year": "1985",
-      "rating": "★★★",
-      "watched": "2026-11-11",
-      "rewatch": false,
-      "url": "https://letterboxd.com/kyyllannn/film/a-view-to-a-kill/"
     }
   ]
 }
