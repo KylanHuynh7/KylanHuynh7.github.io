@@ -1,7 +1,15 @@
 {
   "user": "kyyllannn",
-  "fetched": "2026-12-17T18:29:21.602Z",
+  "fetched": "2026-12-18T18:11:24.125Z",
   "entries": [
+    {
+      "title": "Avengers: Doomsday",
+      "year": "2026",
+      "rating": "★★",
+      "watched": "2026-12-17",
+      "rewatch": false,
+      "url": "https://letterboxd.com/kyyllannn/film/avengers-doomsday/"
+    },
     {
       "title": "Non-Stop",
       "year": "2014",
@@ -57,14 +65,6 @@
       "watched": "2026-11-27",
       "rewatch": false,
       "url": "https://letterboxd.com/kyyllannn/film/mission-impossible-ii/"
-    },
-    {
-      "title": "Mission: Impossible",
-      "year": "1996",
-      "rating": "★★★★",
-      "watched": "2026-11-22",
-      "rewatch": false,
-      "url": "https://letterboxd.com/kyyllannn/film/mission-impossible/"
     }
   ]
 }
